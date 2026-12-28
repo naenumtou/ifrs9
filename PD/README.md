@@ -29,6 +29,7 @@ There are three components related to the PD Models, which are included **unbias
 * `survivalAnalysis.ipynb`: The survival analysis model is using non-parametric model to build 12-Month unbias and lifetime PD.
 * `chainLadder.ipynb`: The Filled triangle curves with Chain Ladder approach.
 * `gammaFitting.ipynb`: The extrapolation curves with Gamma fitting. This is to extend the lifetime curves for longer periods.
+* `gammaMethodOfMoments.ipynb`: The Gamma fitting of lifetime curves with the Method of Moments, comparing the naive version with the truncated version that accounts for the default timing being observed only up to the last year.
 * `PDCalibration.ipynb`: The PD Calibration with Central Tendency and PD Scalar. This is to carlibrate the lifetime curves for a given time (value).
 * `limitPDCurves.ipynb`: The method to overcome PD Curves with data limitation (Shorter period).
 * `transitionMatrix.ipynb`: The transition matrix model is using for 12-Month unbias and lifetime PD.
