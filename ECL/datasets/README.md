@@ -17,3 +17,5 @@ Dataset used for developing ECL Calculation is month-end transaction data as par
 | ECLData.csv | The sample of transaction data for ECL Calculation |
 | HistoricalMEV.csv | The historical data for ECL Wieghted scenarios calculation |
 | ForecastedMEV.csv | The forecasted data for ECL Wieghted scenarios calculation |
+| macroData.csv | The raw macroeconomics data for best and worst scenarios (Copy from PD datasets) |
+| macroSign.csv | The raw macroeconomics type and intuitive sign (Copy from PD datasets) |
