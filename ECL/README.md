@@ -17,4 +17,4 @@ The International Accounting Standards Board (IASB) and other accounting standar
 * `abAmortization.ipynb`: The unusual case amortization schedule using python. The case that schedule term, interest rate and installment are not consistency.
 * `abAmortization.sas`: The unusual case amortization schedule using SAS. The case that schedule term, interest rate and installment are not consistency.
 * `ECLLimitLevel_Truncate.ipynb`: The amortization schedule of hybird loan with truncate option. The loan can be converted between revolving loan and term loan.
-* `MEV_Scenario_Growth_Deviation.ipynb`: The best and worst macroeconomic scenarios from the historical deviation of yearly change above and below the long-run average. It covers nominal, index and rate variables.
+* `MEV_Scenario_Deviation.ipynb`: The best and worst macroeconomic scenarios from the historical deviation of yearly change above and below the long-run average. It covers nominal, index and rate variables.
